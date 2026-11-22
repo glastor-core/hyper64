@@ -7,7 +7,8 @@
 //! - 1 MB: Streaming buffers, data blobs, large-scale media chunks
 
 use base64::Engine;
-use criterion::{BenchmarkId, Criterion, Throughput, black_box, criterion_group, criterion_main};
+use criterion::{BenchmarkId, Criterion, Throughput, criterion_group, criterion_main};
+use std::hint::black_box;
 
 const SIZES: [usize; 4] = [64, 1024, 65536, 1048576];
 
