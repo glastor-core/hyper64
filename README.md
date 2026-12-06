@@ -332,3 +332,12 @@ Licensed under either of:
 - MIT license ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
+
+---
+
+## Engineered by Glastor
+
+Built and maintained by **[Glastor](https://glastor.es)** — Rust Systems Engineering & SIMD Engines (@glastor-core).
+
+- **Website & B2B Rust Consulting:** [glastor.es](https://glastor.es) · [English Overview](https://glastor.es/en)
+- **Engineering RFDs & Benchmarks:** [glastor.es/recursos](https://glastor.es/recursos)
