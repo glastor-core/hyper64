@@ -339,5 +339,6 @@ at your option.
 
 Built and maintained by **[Glastor](https://glastor.es)** — Rust Systems Engineering & SIMD Engines (@glastor-core).
 
-- **Website & B2B Rust Consulting:** [glastor.es](https://glastor.es) · [English Overview](https://glastor.es/en)
-- **Engineering RFDs & Benchmarks:** [glastor.es/recursos](https://glastor.es/recursos)
+- **Reproducible p99 Benchmarking (RFD-009):** [English](https://glastor.es/en/resources/reproducible-p99-latency-benchmarking) · [Español](https://glastor.es/recursos/benchmarking-reproducible-latencia-p99)
+- **Cutting Cloud Compute Costs 40–70% with Rust (RFD-008):** [English](https://glastor.es/en/resources/cloud-cost-reduction-rust-backend) · [Español](https://glastor.es/recursos/reducir-costes-cloud-backend-rust)
+- **Website & B2B Rust Consulting:** [glastor.es](https://glastor.es) · [English](https://glastor.es/en) · [Argentina](https://glastor.es/argentina)
