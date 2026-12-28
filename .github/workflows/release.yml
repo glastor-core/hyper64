@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  id-token: write
+  attestations: write
 
 jobs:
   release:
@@ -52,6 +54,11 @@ jobs:
             VERSION=$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[0].version')
             echo "tag=v${VERSION}" >> $GITHUB_OUTPUT
           fi
+
+      - name: Attest Build Provenance (SLSA / Sigstore)
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: target/package/*.crate
 
       - name: Create or Update GitHub Release
         uses: softprops/action-gh-release@v3
